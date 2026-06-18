@@ -1,0 +1,7 @@
+-- Virtual fields: naming actions create virtuals; only casting finalizes them
+take a . @ alias renamed
+take b . @ prefix p_
+take c . @ suffix _s
+take renamed . ^ string
+take p_b . ^ integer
+take c_s . ^ string

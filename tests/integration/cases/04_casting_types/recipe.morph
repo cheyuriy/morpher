@@ -1,0 +1,15 @@
+-- Every FinalType, plus cast_safe (failure -> Null) and cast_default
+take s . ^ string
+take i . ^ integer
+take dec . ^ decimal
+take f . ^ float
+take ts . ^ timestamp
+take ut . ^ unixtime
+take utms . ^ unixtime_ms
+take utns . ^ unixtime_ns
+take b . ^ boolean
+take j . ^ json
+take d . ^ date
+take asis . ^ as_is
+take bad . ^ cast_safe integer
+take bad2 . ^ cast_default integer 99

@@ -1,0 +1,3 @@
+-- Default use_absent strategy: a missing field yields Absent and is skipped
+take missing . ^ string
+take present . ^ string

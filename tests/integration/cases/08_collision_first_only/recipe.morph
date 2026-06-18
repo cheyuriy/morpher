@@ -1,0 +1,3 @@
+-- Two instructions target the same output name; first_only keeps the first.
+take a . @ alias k . ^ string
+take b . @ alias k . ^ string

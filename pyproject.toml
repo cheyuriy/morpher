@@ -1,0 +1,63 @@
+[project]
+name = "morpher"
+version = "0.1.0"
+description = "Transform JSON-like dictionaries from one form to another using a simple DSL stored in .morph files."
+readme = "README.md"
+authors = [
+    { name = "cheyuriydev", email = "cheyuriydev@gmail.com" }
+]
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = [
+    "lark>=1.1,<2",
+    "jsonpath-ng>=1.6,<2",
+    "arrow>=1.3,<2",
+    "pydantic>=2.6,<3",
+    "pyyaml>=6,<7",
+    "tomli-w>=1.0,<2",
+    "typer>=0.12,<1",
+]
+
+[project.scripts]
+morpher = "morpher.cli:app"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-cov",
+    "ruff",
+    "mypy",
+    "types-pyyaml",
+]
+
+[build-system]
+requires = ["uv_build>=0.9.18,<0.10.0"]
+build-backend = "uv_build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+# The grammar is a single string literal with intentionally long terminal lines.
+"src/morpher/dsl/grammar.py" = ["E501"]
+# Typer's documented API puts Option() calls in argument defaults.
+"src/morpher/cli.py" = ["B008"]
+
+[tool.mypy]
+python_version = "3.11"
+packages = ["morpher"]
+strict = true
+warn_unused_ignores = false
+
+[[tool.mypy.overrides]]
+module = ["jsonpath_ng.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

@@ -1,0 +1,16 @@
+{
+  "s": "STRING",
+  "i": "INTEGER",
+  "dec": "DECIMAL",
+  "f": "FLOAT",
+  "ts": "TIMESTAMP",
+  "ut": "UNIXTIME",
+  "utms": "UNIXTIME_MS",
+  "utns": "UNIXTIME_NS",
+  "b": "BOOLEAN",
+  "j": "JSON",
+  "d": "DATE",
+  "asis": "AS_IS",
+  "bad": "INTEGER",
+  "bad2": "INTEGER"
+}

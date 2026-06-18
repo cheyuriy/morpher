@@ -1,0 +1,4 @@
+-- finalize_at_finish auto-finalizes untouched source fields as AS_IS;
+-- `drop` keeps a field out of the output despite finalization.
+drop secret
+take a . ^ integer

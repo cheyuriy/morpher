@@ -1,0 +1,8 @@
+-- Transformations: extract, flatten+split, upper, lower, apply
+take blob . !extract $.user.name . ^ string
+take addr . !flatten . @ split
+take addr_city . ^ string
+take addr_zip . ^ string
+take word . !upper . ^ string
+take name . !lower . @ alias lname . ^ string
+take n . !apply double . ^ integer

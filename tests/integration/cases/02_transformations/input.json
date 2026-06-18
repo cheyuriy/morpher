@@ -1,0 +1,7 @@
+{
+  "blob": {"user": {"name": "alice"}},
+  "addr": {"city": "NYC", "zip": "10001"},
+  "word": "hi",
+  "name": "BOB",
+  "n": 21
+}

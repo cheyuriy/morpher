@@ -1,0 +1,6 @@
+-- Pointer actions: partial, first, last, nth, and empty-list -> Null
+take obj . #partial[a, b] . ^ json
+take arr . #first . ^ string
+take arr . #last . @ alias arr_last . ^ string
+take arr . #nth 2 . @ alias arr_2 . ^ string
+take empty . #first . ^ string

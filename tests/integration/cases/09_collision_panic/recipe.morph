@@ -1,0 +1,3 @@
+-- Two instructions target the same output name; panic raises on the collision.
+take a . @ alias k . ^ string
+take b . @ alias k . ^ string
